@@ -29,13 +29,4 @@ I enjoy turning ideas into playable prototypes and improving the systems behind 
 | Procedural generation | Algorithms and dynamic environments |
 | 3D development | Modeling and interactive environments |
 
-## GitHub activity
-
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gunmin20&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunmin20&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-
-<img width="75%" src="https://streak-stats.demolab.com?user=gunmin20&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
-</div>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:245da8&height=100&section=footer" alt="" />
