@@ -4,7 +4,7 @@
 
 Building games, systems, and new experiences.
 
-[![GitHub](https://img.shields.io/badge/GitHub-gunmin20-181717?style=flat-square&logo=github)](https://github.com/gunmin20)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-245da8?style=flat-square&logo=githubpages&logoColor=white)](https://gunmin20.github.io/portfolio/)
 
 </div>
 
