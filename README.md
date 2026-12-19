@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:245da8&height=190&section=header&text=GUNMIN20&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Game%20%26%20Software%20Developer&descSize=16&descAlignY=72" alt="GUNMIN20 — Game & Software Developer" />
+<img width="100%" src="./assets/profile-header.svg" alt="GUNMIN20 — Game &amp; Software Developer" />
 
 Building games, systems, and new experiences.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-245da8?style=flat-square&logo=githubpages&logoColor=white)](https://gunmin20.github.io/portfolio/)
+**[Portfolio Website →](https://gunmin20.github.io/portfolio/)**
 
 </div>
 
@@ -27,9 +27,7 @@ Explore more on my [portfolio website](https://gunmin20.github.io/portfolio/).
 
 ## Tech stack
 
-<p>
-<img src="https://skillicons.dev/icons?i=unity,cs,python,robloxstudio,lua,blender,git,github&perline=8" alt="Unity, C#, Python, Roblox Studio, Lua, Blender, Git, GitHub" />
-</p>
+`Unity` · `C#` · `Python` · `Roblox Studio` · `Lua` · `Blender` · `Git` · `GitHub`
 
 ## Development focus
 
@@ -43,6 +41,6 @@ Explore more on my [portfolio website](https://gunmin20.github.io/portfolio/).
 
 ## Development activity
 
-[![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=gunmin20&theme=github-dark&hide_border=true&color=8bb9ff&line=5795e6&point=ffffff)](https://github.com/gunmin20)
+[View contributions and development activity →](https://github.com/gunmin20#year-link-2026)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:245da8&height=100&section=footer" alt="" />
+
