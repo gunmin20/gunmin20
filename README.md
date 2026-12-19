@@ -1,66 +1,33 @@
-<div align="center">
+# gunmin20
 
-<img src="./assets/header.svg" width="100%" alt="GUNMIN20 — Game Developer / Programmer" />
+**Game Developer · Gameplay & Systems Programming**
 
-[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=480&lines=Building+interactive+worlds;Exploring+gameplay+and+simulation;Turning+ideas+into+playable+games)](https://github.com/gunmin20)
+I develop games and interactive systems, with an interest in gameplay mechanics, multiplayer architecture, AI simulation, and procedural generation.
 
-![Focus](https://img.shields.io/badge/FOCUS-GAME_DEVELOPMENT-245da8?style=for-the-badge)
-![Engine](https://img.shields.io/badge/ENGINE-UNITY-202833?style=for-the-badge&logo=unity)
-![Profile views](https://komarev.com/ghpvc/?username=gunmin20&style=for-the-badge&color=245da8)
+My approach emphasizes prototyping, iterative development, and building systems that balance technical complexity with the player experience.
 
-</div>
+## Areas of interest
 
-## 01 / About
+- **Gameplay programming** — game mechanics, player interactions, and multiplayer systems
+- **Simulation** — AI behavior and tactical systems
+- **Procedural generation** — algorithms for dynamic environments and level generation
+- **Game development** — prototyping, usability, and production workflows
 
-```yaml
-developer: gunmin20
-focus: Game development
-interests:
-  - Gameplay programming
-  - Multiplayer systems
-  - AI and simulation
-  - Procedural generation
-approach: Design, build, test, iterate
-```
+## Technologies
 
-## 02 / Toolkit
+<p>
+  <img src="https://skillicons.dev/icons?i=unity,cs,python,lua,blender,git,github" alt="Unity, C#, Python, Lua, Blender, Git, GitHub" />
+</p>
 
-| Game engines & languages | Tools & workflow |
-| :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=unity,cs,python,lua&perline=4" alt="Unity, C#, Python, Lua" /> | <img src="https://skillicons.dev/icons?i=blender,git,github,visualstudio&perline=4" alt="Blender, Git, GitHub, Visual Studio" /> |
-| ![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-202833?style=flat-square&logo=robloxstudio&logoColor=white) | Version control · 3D development |
+Unity · C# · Python · Roblox Studio · Luau · Blender · Git
 
-## 03 / Development lab
+## GitHub activity
 
-| Track | What I explore |
-| :--- | :--- |
-| **01 — Gameplay** | Multiplayer interactions, mechanics and player experience |
-| **02 — Simulation** | AI behavior, tactical systems and emergent outcomes |
-| **03 — Generation** | Procedural maps, algorithms and dynamic environments |
-| **04 — Worlds** | 3D modeling, level design and interactive spaces |
-
-## 04 / GitHub telemetry
-
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gunmin20&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunmin20&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-
-<img width="75%" src="https://streak-stats.demolab.com?user=gunmin20&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gunmin20&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff" alt="Contribution activity graph" />
-</div>
-
-## 05 / Achievements
-
-[![View GitHub achievements](https://img.shields.io/badge/VIEW-GITHUB_ACHIEVEMENTS-245da8?style=for-the-badge&logo=github)](https://github.com/gunmin20?tab=achievements)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=gunmin20&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gunmin20&amp;show_icons=true&amp;hide_border=true" alt="GitHub statistics" />
+</picture>
 
 ---
 
-<div align="center">
-
-**Always building. Always learning.**
-
-[GitHub](https://github.com/gunmin20) · [Repositories](https://github.com/gunmin20?tab=repositories)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:245da8&height=90&section=footer" alt="" />
-</div>
+[Repositories](https://github.com/gunmin20?tab=repositories) · [Achievements](https://github.com/gunmin20?tab=achievements)
