@@ -35,7 +35,7 @@ I enjoy turning ideas into playable prototypes and improving the systems behind 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=gunmin20&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunmin20&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=gunmin20&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff" alt="Contribution activity graph" />
+<img width="75%" src="https://streak-stats.demolab.com?user=gunmin20&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:245da8&height=100&section=footer" alt="" />
