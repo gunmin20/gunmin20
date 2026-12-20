@@ -29,4 +29,6 @@ I enjoy turning ideas into playable prototypes and improving the systems behind 
 | Procedural generation | Algorithms and dynamic environments |
 | 3D development | Modeling and interactive environments |
 
+<img width="100%" src="https://raw.githubusercontent.com/gunmin20/git-timeline/main/timeline.svg" alt="Project development timeline" />
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:245da8&height=100&section=footer" alt="" />
