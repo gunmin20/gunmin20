@@ -1,6 +1,10 @@
 <div align="center">
 
-<img width="100%" src="./assets/wave-header.svg" alt="GUNMIN20 — Game Developer / Programmer" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-header.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/wave-header-light.svg" />
+  <img width="100%" src="./assets/wave-header.svg" alt="GUNMIN20 — Game Developer / Programmer" />
+</picture>
 
 Building games, systems, and new experiences.
 
@@ -29,4 +33,8 @@ I enjoy turning ideas into playable prototypes and improving the systems behind 
 | Procedural generation | Algorithms and dynamic environments |
 | 3D development | Modeling and interactive environments |
 
-<img width="100%" src="./assets/wave-footer.svg" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-footer.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/wave-footer-light.svg" />
+  <img width="100%" src="./assets/wave-footer.svg" alt="" />
+</picture>
