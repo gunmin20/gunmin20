@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:245da8&height=190&section=header&text=GUNMIN20&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Game%20Developer%20%2F%20Programmer&descSize=16&descAlignY=72" alt="GUNMIN20 — Game Developer / Programmer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:245da8&height=220&section=header&text=GUNMIN20&fontSize=48&fontAlignY=36&fontColor=ffffff&animation=fadeIn&desc=Game%20Developer%20%2F%20Programmer&descSize=16&descAlignY=55" alt="GUNMIN20 — Game Developer / Programmer" />
 
 Building games, systems, and new experiences.
 
