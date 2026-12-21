@@ -18,6 +18,8 @@ jobs:
         with:
           owner: ${{ github.repository_owner }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
+          private-token: ${{ secrets.TIMELINE_PRIVATE_TOKEN }}
+          private-projects: ${{ secrets.TIMELINE_PRIVATE_PROJECTS }}
           config: config.json
           output: timeline.svg
       - name: Generate light timeline
@@ -25,6 +27,8 @@ jobs:
         with:
           owner: ${{ github.repository_owner }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
+          private-token: ${{ secrets.TIMELINE_PRIVATE_TOKEN }}
+          private-projects: ${{ secrets.TIMELINE_PRIVATE_PROJECTS }}
           config: config.light.json
           output: timeline-light.svg
       - name: Commit generated SVGs
