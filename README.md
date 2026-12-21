@@ -34,6 +34,12 @@ I enjoy turning ideas into playable prototypes and improving the systems behind 
 | 3D development | Modeling and interactive environments |
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./timeline.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./timeline-light.svg" />
+  <img width="100%" src="./timeline.svg" alt="Project Development Timeline" />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-footer.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/wave-footer-light.svg" />
   <img width="100%" src="./assets/wave-footer.svg" alt="" />
