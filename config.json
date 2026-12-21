@@ -6,6 +6,8 @@
   "show_commit_gaps": true,
   "inactivity_days": 30,
   "exclude": [
-    "gunmin20"
+    "gunmin20",
+    "portfolio",
+    "SM-T583-ROM"
   ]
 }
