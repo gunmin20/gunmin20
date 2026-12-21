@@ -1,0 +1,11 @@
+{
+  "theme": "light",
+  "show_release_markers": true,
+  "show_version_labels": true,
+  "include_prereleases": true,
+  "show_commit_gaps": true,
+  "inactivity_days": 30,
+  "exclude": [
+    "gunmin20"
+  ]
+}
