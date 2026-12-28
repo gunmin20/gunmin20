@@ -60,9 +60,11 @@
 <defs><linearGradient id="density-154" gradientUnits="userSpaceOnUse" x1="204" x2="792">
 <stop offset="0.92465753" stop-color="#0969da" stop-opacity="0.4750"/>
 <stop offset="0.94109589" stop-color="#0969da" stop-opacity="0.3000"/>
-<stop offset="0.95890411" stop-color="#0969da" stop-opacity="1.0000"/>
+<stop offset="0.96027397" stop-color="#0969da" stop-opacity="1.0000"/>
+<stop offset="0.97945205" stop-color="#0969da" stop-opacity="0.3000"/>
+<stop offset="0.99041096" stop-color="#0969da" stop-opacity="0.6500"/>
 </linearGradient></defs>
-<rect x="743.7" y="154" width="27.4" height="12" rx="4" fill="url(#density-154)"><title>2026-12-02 to 2026-12-19</title></rect>
+<rect x="743.7" y="154" width="41.9" height="12" rx="4" fill="url(#density-154)"><title>2026-12-02 to 2026-12-28</title></rect>
 <line x1="24" x2="792" y1="172" y2="172" stroke="#d1d9e0" opacity=".3"/>
 <text x="24" y="220" font-size="12"><title>git-timeline</title>
 <tspan x="24" dy="0">git-timeline</tspan>
