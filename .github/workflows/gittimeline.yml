@@ -35,7 +35,9 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add timeline.svg timeline-light.svg
+          mkdir -p profile
+          cp timeline.svg timeline-light.svg profile/
+          git add timeline.svg timeline-light.svg profile/timeline.svg profile/timeline-light.svg
           if ! git diff --cached --quiet; then
             git commit -m "Update project timeline"
             git push
