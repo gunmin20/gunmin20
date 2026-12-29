@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - name: Generate dark timeline
-        uses: gunmin20/git-timeline@17761e7589d96e6d700b54fc623ede0077dee6fc # GitTimeline PR #35
+        uses: gunmin20/git-timeline@ed52f09cdda4d684295aee134afa0c48fc92f605 # GitTimeline PR #36
         with:
           owner: ${{ github.repository_owner }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
@@ -29,7 +29,7 @@ jobs:
           config: config.json
           output: timeline.svg
       - name: Generate light timeline
-        uses: gunmin20/git-timeline@17761e7589d96e6d700b54fc623ede0077dee6fc # GitTimeline PR #35
+        uses: gunmin20/git-timeline@ed52f09cdda4d684295aee134afa0c48fc92f605 # GitTimeline PR #36
         with:
           owner: ${{ github.repository_owner }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
