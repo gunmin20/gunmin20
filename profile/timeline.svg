@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="317" viewBox="0 0 820 317" role="img" aria-label="Project development timeline">
-<rect x="1" y="1" width="818" height="315" rx="12" fill="#0d1117" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="345" viewBox="0 0 820 345" role="img" aria-label="Project development timeline">
+<rect x="1" y="1" width="818" height="343" rx="12" fill="#0d1117" stroke="#30363d"/>
 <defs><pattern id="no-commits" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#0d1117"/><path d="M0 0V6" stroke="#58a6ff" stroke-width="2" opacity=".5"/></pattern></defs>
 <g font-family="Arial,sans-serif" fill="#e6edf3">
 <text x="24" y="27" font-size="19" font-weight="bold">Project Development Timeline</text>
@@ -87,9 +87,31 @@
 <path d="M772.7 213 l7 7 -7 7 -7 -7 Z" fill="#e3b341" stroke="#e6edf3"><title>Major release: v1.0.0 (2026-12-20)</title></path>
 <line x1="24" x2="792" y1="251" y2="251" stroke="#30363d" opacity=".3"/>
 <line x1="24" x2="796" y1="262" y2="262" stroke="#30363d"/>
-<rect x="40" y="276" width="22" height="10" rx="3" fill="#58a6ff"/><text x="70" y="285" font-size="11" fill="#9198a1">Project period</text>
-<rect x="190" y="276" width="22" height="10" fill="url(#no-commits)" stroke="#58a6ff"/><text x="220" y="285" font-size="11" fill="#9198a1">No commits</text>
-<path d="M350 276 H372 V286 H350 L344 281 Z" fill="#58a6ff"/><text x="380" y="285" font-size="11" fill="#9198a1">Continued from earlier period</text>
-<path d="M635 274 l7 7 -7 7 -7 -7 Z" fill="#0d1117" stroke="#e6edf3"/><text x="651" y="285" font-size="11" fill="#9198a1">Release</text>
-<text x="40" y="305" font-size="11" fill="#9198a1">Blue intensity · weekly commits   1–5 / 6–15 / 16–30 / 31–50 / 51+     |     Box · Archived     |     Gold diamond · Major release</text>
+<g id="legend" fill="#9198a1" font-size="12">
+<g transform="translate(40 281)"><rect y="-5" width="22" height="10" rx="3" fill="#58a6ff"/></g><text x="72" y="285">Project period</text>
+<g transform="translate(258 281)"><rect y="-5" width="22" height="10" fill="url(#no-commits)" stroke="#58a6ff"/></g><text x="290" y="285">No commits</text>
+<g transform="translate(475 281)"><path d="M4 -5H22V5H4L-2 0Z" fill="#58a6ff"/></g><text x="507" y="285">Continued from earlier period</text>
+<g transform="translate(40 304)"><path d="M11 -4 l4 4 -4 4 -4 -4 Z" fill="#0d1117" stroke="#e6edf3" stroke-width="1.6"/></g><text x="72" y="308">Regular release</text>
+<g transform="translate(258 304)"><path d="M11 -7 l7 7 -7 7 -7 -7 Z" fill="#e3b341" stroke="#e6edf3"/></g><text x="290" y="308">Major release</text>
+<g transform="translate(475 304)"><path transform="translate(5 -6)" d="M0 1H12V4H0Z M1 4V11H11V4 M4 7H8" fill="none" stroke="#9198a1"/></g><text x="507" y="308">Archived</text>
+<text x="40" y="333">Weekly commits</text>
+<defs><linearGradient id="weekly-scale">
+<stop offset="0%" stop-color="#58a6ff" stop-opacity="0.3000"/>
+<stop offset="25%" stop-color="#58a6ff" stop-opacity="0.4750"/>
+<stop offset="50%" stop-color="#58a6ff" stop-opacity="0.6500"/>
+<stop offset="75%" stop-color="#58a6ff" stop-opacity="0.8250"/>
+<stop offset="100%" stop-color="#58a6ff" stop-opacity="1.0000"/>
+</linearGradient></defs>
+<rect x="180" y="324" width="160" height="10" rx="3" fill="url(#weekly-scale)"/>
+<rect x="367" y="324" width="17" height="10" rx="2" fill="#58a6ff" opacity="0.3000"/>
+<text x="390" y="333">1–5</text>
+<rect x="453" y="324" width="17" height="10" rx="2" fill="#58a6ff" opacity="0.4750"/>
+<text x="476" y="333">6–15</text>
+<rect x="539" y="324" width="17" height="10" rx="2" fill="#58a6ff" opacity="0.6500"/>
+<text x="562" y="333">16–30</text>
+<rect x="625" y="324" width="17" height="10" rx="2" fill="#58a6ff" opacity="0.8250"/>
+<text x="648" y="333">31–50</text>
+<rect x="711" y="324" width="17" height="10" rx="2" fill="#58a6ff" opacity="1.0000"/>
+<text x="734" y="333">51+</text>
+</g>
 </g></svg>
