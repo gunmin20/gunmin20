@@ -1,6 +1,12 @@
 name: Generate profile timeline
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/gittimeline.yml'
+      - 'config.json'
+      - 'config.light.json'
   schedule:
     - cron: '17 3 * * *'
 permissions:
@@ -14,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - name: Generate dark timeline
-        uses: gunmin20/git-timeline@v1.4.0
+        uses: gunmin20/git-timeline@323a0ebd2262aa132e5c39b3a8d82c0fb8dcc3c9 # GitTimeline PR #34
         with:
           owner: ${{ github.repository_owner }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
@@ -23,7 +29,7 @@ jobs:
           config: config.json
           output: timeline.svg
       - name: Generate light timeline
-        uses: gunmin20/git-timeline@v1.4.0
+        uses: gunmin20/git-timeline@323a0ebd2262aa132e5c39b3a8d82c0fb8dcc3c9 # GitTimeline PR #34
         with:
           owner: ${{ github.repository_owner }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
