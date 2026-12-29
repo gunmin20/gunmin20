@@ -31,6 +31,7 @@
 <line x1="792" x2="792" y1="74" y2="257" stroke="#30363d" stroke-dasharray="3 4"/>
 <line id="today-marker" x1="787.2" x2="787.2" y1="74" y2="257" stroke="#e3b341" stroke-dasharray="3 3"/>
 <text x="787.2" y="49" text-anchor="end" font-size="10" fill="#e3b341">Today</text>
+<g transform="translate(8 82)" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round"><rect x="1" y="5" width="10" height="7" rx="1.5"/><path d="M3 5V3.7a3 3 0 0 1 6 0V5 M6 8v1.5"/></g>
 <text x="24" y="92" font-size="12"><title>ON CAMERA</title>
 <tspan x="24" dy="0">ON CAMERA</tspan>
 </text>
@@ -76,7 +77,7 @@
 <defs><linearGradient id="density-214" gradientUnits="userSpaceOnUse" x1="204" x2="792">
 <stop offset="0.96712329" stop-color="#58a6ff" stop-opacity="1.0000"/>
 <stop offset="0.97945205" stop-color="#58a6ff" stop-opacity="1.0000"/>
-<stop offset="0.99178082" stop-color="#58a6ff" stop-opacity="0.6500"/>
+<stop offset="0.99178082" stop-color="#58a6ff" stop-opacity="0.8250"/>
 </linearGradient></defs>
 <rect x="771.1" y="214" width="16.1" height="12" rx="4" fill="url(#density-214)"><title>2026-12-19 to 2026-12-29</title></rect>
 <path d="M785.6 220 L767.6 238 H759.6" fill="none" stroke="#e6edf3" stroke-width="1"/>
@@ -94,6 +95,7 @@
 <g transform="translate(40 304)"><path d="M11 -4 l4 4 -4 4 -4 -4 Z" fill="#0d1117" stroke="#e6edf3" stroke-width="1.6"/></g><text x="72" y="308">Regular release</text>
 <g transform="translate(258 304)"><path d="M11 -7 l7 7 -7 7 -7 -7 Z" fill="#e3b341" stroke="#e6edf3"/></g><text x="290" y="308">Major release</text>
 <g transform="translate(475 304)"><path transform="translate(5 -6)" d="M0 1H12V4H0Z M1 4V11H11V4 M4 7H8" fill="none" stroke="#9198a1"/></g><text x="507" y="308">Archived</text>
+<g transform="translate(648 304)"><g transform="translate(5 -6)" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round"><rect x="1" y="5" width="10" height="7" rx="1.5"/><path d="M3 5V3.7a3 3 0 0 1 6 0V5 M6 8v1.5"/></g></g><text x="680" y="308">Private</text>
 <text x="40" y="333">Weekly commits</text>
 <defs><linearGradient id="weekly-scale">
 <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.3000"/>
