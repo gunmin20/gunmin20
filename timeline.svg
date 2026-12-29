@@ -73,19 +73,19 @@
 <text x="24" y="224" font-size="12"><title>git-timeline</title>
 <tspan x="24" dy="0">git-timeline</tspan>
 </text>
-<text x="24" y="238" font-size="11" fill="#9198a1">v1.4.0 · 9 releases</text>
+<text x="24" y="238" font-size="11" fill="#9198a1">v1.5.0 · 10 releases</text>
 <defs><linearGradient id="density-214" gradientUnits="userSpaceOnUse" x1="204" x2="792">
 <stop offset="0.96712329" stop-color="#58a6ff" stop-opacity="1.0000"/>
 <stop offset="0.97945205" stop-color="#58a6ff" stop-opacity="1.0000"/>
-<stop offset="0.99178082" stop-color="#58a6ff" stop-opacity="0.8250"/>
+<stop offset="0.99178082" stop-color="#58a6ff" stop-opacity="1.0000"/>
 </linearGradient></defs>
 <rect x="771.1" y="214" width="16.1" height="12" rx="4" fill="url(#density-214)"><title>2026-12-19 to 2026-12-29</title></rect>
-<path d="M785.6 220 L767.6 238 H759.6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="755.6" y="242" font-size="11" text-anchor="end" fill="#e6edf3">v1.4.0</text>
-<path d="M772.7 220 L754.7 202 H746.7" fill="none" stroke="#e3b341" stroke-width="1"/>
-<text x="742.7" y="206" font-size="11" text-anchor="end" fill="#e3b341">v1.0.0</text>
-<path d="M785.6 216 l4 4 -4 4 -4 -4 Z" fill="#0d1117" stroke="#e6edf3" stroke-width="1.6"><title>v1.4.0 (2026-12-28), v1.3.0 (2026-12-22), v1.2.0 (2026-12-21), v1.1.4 (2026-12-21), v1.1.3 (2026-12-21), v1.1.2 (2026-12-21), v1.1.1 (2026-12-21), v1.1.0 (2026-12-21) | 2026-12-28</title></path>
-<path d="M772.7 213 l7 7 -7 7 -7 -7 Z" fill="#e3b341" stroke="#e6edf3"><title>Major release: v1.0.0 (2026-12-20)</title></path>
+<path d="M787.2 220 L769.2 238 H761.2" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="757.2" y="242" font-size="11" text-anchor="end" fill="#e6edf3">v1.5.0</text>
+<path d="M774.3 220 L756.3 202 H748.3" fill="none" stroke="#e3b341" stroke-width="1"/>
+<text x="744.3" y="206" font-size="11" text-anchor="end" fill="#e3b341">v1.0.0</text>
+<path d="M787.2 216 l4 4 -4 4 -4 -4 Z" fill="#0d1117" stroke="#e6edf3" stroke-width="1.6"><title>v1.5.0 (2026-12-29), v1.4.0 (2026-12-28), v1.3.0 (2026-12-22) | 2026-12-29</title></path>
+<path d="M774.3 213 l7 7 -7 7 -7 -7 Z" fill="#e3b341" stroke="#e6edf3"><title>Major release: v1.2.0 (2026-12-21), v1.1.4 (2026-12-21), v1.1.3 (2026-12-21), v1.1.2 (2026-12-21), v1.1.1 (2026-12-21), v1.1.0 (2026-12-21), v1.0.0 (2026-12-20)</title></path>
 <line x1="24" x2="792" y1="251" y2="251" stroke="#30363d" opacity=".3"/>
 <line x1="24" x2="796" y1="262" y2="262" stroke="#30363d"/>
 <g id="legend" fill="#9198a1" font-size="12">
