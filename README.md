@@ -34,9 +34,9 @@ I enjoy turning ideas into playable prototypes and improving the systems behind 
 | 3D development | Modeling and interactive environments |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gunmin20/gunmin20/e646b610df9d47410459e2375c11de8a062af1af/profile/timeline.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gunmin20/gunmin20/e646b610df9d47410459e2375c11de8a062af1af/profile/timeline-light.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/gunmin20/gunmin20/e646b610df9d47410459e2375c11de8a062af1af/profile/timeline.svg" alt="Project Development Timeline" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gunmin20/gunmin20/9faf07888fab01deb896f67f4439843c7c09dcd2/profile/timeline.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gunmin20/gunmin20/9faf07888fab01deb896f67f4439843c7c09dcd2/profile/timeline-light.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/gunmin20/gunmin20/9faf07888fab01deb896f67f4439843c7c09dcd2/profile/timeline.svg" alt="Project Development Timeline" />
 </picture>
 
 <picture>
