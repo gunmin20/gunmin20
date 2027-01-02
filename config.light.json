@@ -1,4 +1,5 @@
 {
+  "keep_past_projects": true,
   "theme": "light",
   "show_release_markers": true,
   "show_version_labels": true,
