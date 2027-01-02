@@ -1,4 +1,6 @@
 {
+  "period": "multi-year",
+  "start_year": 2026,
   "theme": "light",
   "show_release_markers": true,
   "show_version_labels": true,
